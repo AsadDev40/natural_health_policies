@@ -1,3 +1,6 @@
+Here is the updated HTML with the **Payment Information** and **Third-Party Services** sections modified to reflect Apple In-App Purchases for iOS and Stripe/PayPal for the Play Store (Android).
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -102,12 +105,12 @@ We do not collect your phone number, physical address, or any sensitive personal
 
     <div class="section">
       <h2>Payment Information</h2>
-      <p>We use trusted third-party payment processors to handle all transactions:
+      <p>We use trusted third-party payment processors to handle all transactions depending on your platform:
 
-• Stripe — for credit and debit card payments
-• PayPal — for PayPal account payments
+• Apple App Store — Payments on iOS devices are handled securely by Apple via In-App Purchases.
+• Google Play Store / Android — Payments are handled securely through Stripe (for credit and debit card payments) and PayPal (for PayPal account payments).
 
-We do not store, see, or have access to your full card number, CVV, or PayPal credentials. All payment data is handled directly and securely by Stripe and PayPal in accordance with their own privacy policies and PCI DSS compliance standards. We only receive a confirmation of a successful payment and a transaction reference.</p>
+We do not store, see, or have access to your full card number, CVV, PayPal credentials, or Apple account payment details. All payment data is handled directly and securely by the respective platform or processor in accordance with their own privacy policies and compliance standards. We only receive a confirmation of a successful payment and a transaction reference.</p>
     </div>
 
     <div class="section">
@@ -167,8 +170,9 @@ To delete your account, go to Profile → Settings → Delete Account, or contac
       <p>Our app uses the following third-party services, each governed by their own privacy policies:
 
 • Google Firebase (authentication, database, storage)
-• Stripe (payment processing)
-• PayPal (payment processing)
+• Apple (In-App Purchase processing for iOS)
+• Stripe (payment processing for Android)
+• PayPal (payment processing for Android)
 
 We encourage you to review their respective privacy policies.</p>
     </div>
@@ -188,3 +192,5 @@ Email: <a href="mailto:stewartalpha@gmail.com">stewartalpha@gmail.com</a></p>
   </div>
 </body>
 </html>
+
+```
